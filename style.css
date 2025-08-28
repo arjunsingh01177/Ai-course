@@ -1,0 +1,87 @@
+/* Base styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #343A40; /* Default text color */
+}
+
+/* Tech Blue Theme */
+.tech-blue {
+    background-color: #F8F9FA; /* Light Gray */
+    color: #343A40; /* Dark Gray */
+}
+
+.tech-blue header {
+    background-color: #007BFF; /* Bright Blue */
+    color: white;
+    padding: 20px;
+}
+
+.tech-blue footer {
+    background-color: #6C757D; /* Gray */
+    color: white;
+    padding: 10px;
+}
+
+/* Modern Dark Theme */
+.modern-dark {
+    background-color: #212529; /* Almost Black */
+    color: #F8F9FA; /* Light Gray */
+}
+
+.modern-dark header {
+    background-color: #343A40; /* Dark Gray */
+}
+
+.modern-dark footer {
+    background-color: #495057; /* Medium Gray */
+}
+
+/* Fresh Green Theme */
+.fresh-green {
+    background-color: #FFFFFF; /* White */
+    color: #343A40; /* Dark Gray */
+}
+
+.fresh-green header {
+    background-color: #28A745; /* Green */
+    color: white;
+}
+
+.fresh-green footer {
+    background-color: #17A2B8; /* Cyan */
+    color: white;
+}
+
+/* Elegant Purple Theme */
+.elegant-purple {
+    background-color: #F8F9FA; /* Light Gray */
+    color: #343A40; /* Dark Gray */
+}
+
+.elegant-purple header {
+    background-color: #6F42C1; /* Purple */
+    color: white;
+}
+
+.elegant-purple footer {
+    background-color: #E83E8C; /* Pink */
+    color: white;
+}
+
+/* Minimalist Gray Theme */
+.minimalist-gray {
+    background-color: #FFFFFF; /* White */
+    color: #343A40; /* Dark Gray */
+}
+
+.minimalist-gray header {
+    background-color: #6C757D; /* Gray */
+    color: white;
+}
+
+.minimalist-gray footer {
+    background-color: #343A40; /* Dark Gray */
+    color: white;
+}
